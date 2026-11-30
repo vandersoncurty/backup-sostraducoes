@@ -99,6 +99,7 @@ A pasta `canal-telegram/` contém o backup completo do canal de notificações d
 - **css/**, **images/**, **js/**: recursos visuais e scripts do canal
 - **photos/**: fotos publicadas no canal
 - **voice_messages/**: áudios de tradução ao vivo gravados pela própria Karina
+- **messages.html**: index do hitórico de chat na íntegra. abra com seu navegador
 
 Os áudios em `voice_messages/` são registros preciosos da tradutora traduzindo e comentando a obra ao vivo. Eles fazem parte deste backup como forma de preservar sua voz e seu trabalho.
 
