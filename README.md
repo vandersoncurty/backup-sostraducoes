@@ -2,7 +2,7 @@
 
 Este repositório contém um **backup local completo** do blog *SOS Traduções*, dedicado à tradução amadora (fan translation) em português da light novel *Ascendance of a Bookworm* (*Honzuki no Gekokujou* / *Filha Adotiva de um Arquiduque*), bem como do canal de notificações da tradutora no Telegram.
 
-> **⚠️ Nota importante:** A tradutora Karina, idealizadora do projeto SOS Traduções, infelizmente  devido a problemas de saúde. Não haverá mais novas traduções ou atualizações do blog. Este backup foi feito com o propósito de **preservar e conservar todo o conteúdo que ela publicou**, incluindo as traduções dos capítulos, o editorial de encerramento do Livro 1, os áudios de tradução ao vivo gravados por ela e as notificações do canal do Telegram.
+> **⚠️ Nota importante:** A tradutora Karina, idealizadora do projeto SOS Traduções, infelizmente faleceu devido a problemas de saúde. Não haverá mais novas traduções ou atualizações do blog. Este backup foi feito com o propósito de **preservar e conservar todo o conteúdo que ela publicou**, incluindo as traduções dos capítulos, o editorial de encerramento do Livro 1, os áudios de tradução ao vivo gravados por ela e as notificações do canal do Telegram.
 
 ---
 
